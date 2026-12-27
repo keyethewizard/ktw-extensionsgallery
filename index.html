@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Extension Gallery</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="https://keyethewizard.github.io/favicon.svg" type="image/x-icon" />
+
+  <meta property="og:title" content="KeyeTheWizard Extension Gallery" />
+  <meta property="og:description" content="An extension gallery for me." />
+  <meta property="og:url" content="https://bludisanlemon.github.io/lemons-gallery" />
+  <meta property="og:image" content="https://keyethewizard.github.io/favicon.svg" />
+  <meta name="theme-color" content="#FFDAD8" data-react-helmet="true" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Inline Styles for Header -->
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Nunito Sans', sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      overflow-x: hidden;
+    }
+
+    header {
+      width: 100%;
+      background-color: #f7df4a;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    header img {
+      height: 32px;
+    }
+
+    header h1 {
+      font-size: 16px;
+      margin: 0;
+      font-weight: 700;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Header is now correctly inside the <body> -->
+  <header>
+    <img src="https://keyethewizard.github.io/favicon.svg" alt="Logo">
+    <h1>KTW – Extension Gallery</h1>
+  </header>
+
+  <div style="padding: 10px; color: white; background-color: #FFD5D5; border-style: solid; border-color: #D64535; border-radius: 15px; border-width: 2px; text-align: center;">
+    <h2>These extensions are not compatible for Scratch.</h2>
+    <h4>Projects that use these extensions can't be uploaded to the Scratch website.</h4>
+  </div>
+
+  <br>
+  <br>
+  <br>
+  <div id="extensions"></div>
+  <br>
+  <h4 style="color: #DDD;">KTW Extension Gallery is not affiliated with TurboWarp, Scratch, The Scratch Team, or the Scratch Foundation.</h4>
+
+  <script src="builder.js"></script>
+
+</body>
+</html>
