@@ -1,0 +1,1 @@
+# classicmc-game-loader
