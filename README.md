@@ -1,1 +1,1 @@
-# classicmc-game-loader
+# Extensions
